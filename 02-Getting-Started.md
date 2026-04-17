@@ -21,7 +21,18 @@ _All usage of the DOI-BIA organization is subject to the [BIA Code of Conduct](h
   
 ### How does GitHub work?
 
-Training on the use of Github is beyond the scope of this set of guidance, however, more information can be found on the [official GitHub YouTube channel - GitHub for Beginners Playlist ](https://youtube.com/playlist?list=PL0lo9MOBetEFcp4SCWinBdpml9B2U25-f&si=aaITNOk0W0Rys_en).
+GitHub is a cloud-based platform where you can store, share, and work together with others to write code.
+
+Storing your code in a "repository" on GitHub allows you to:
+* Showcase or share your work.
+* Track and manage changes to your code over time.
+* Let others review your code, and make suggestions to improve it.
+* Collaborate on a shared project, without worrying that your changes will impact the work of your collaborators before you're ready to integrate them.
+* Collaborative working, one of GitHub’s fundamental features, is made possible by the open-source software, Git, upon which GitHub is built.
+
+Training on the use of Github is beyond the scope of this set of guidance, however, more information can be found on the [Official GitHub YouTube channel - GitHub for Beginners Playlist ](https://youtube.com/playlist?list=PL0lo9MOBetEFcp4SCWinBdpml9B2U25-f&si=aaITNOk0W0Rys_en).
+
+If you're new to GitHub, and unfamiliar with Git, we recommend working through the articles in the [Start your journey](https://docs.github.com/en/get-started/start-your-journey) category.
 
 ### Code Repository Management
 
