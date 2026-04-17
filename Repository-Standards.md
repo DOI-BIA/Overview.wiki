@@ -29,6 +29,14 @@ that all DGEC users, including sponsored collaborators, require a licensed seat 
 
 Training resources for all DGEC users are available in DOI Talent and for questions related to GitHub see the GitHub.com documentation. For questions or assistance, please use the [DGEC Support channel in Microsoft Teams](https://teams.microsoft.com/l/channel/19%3Af0a88d8b77184bb383fca36ba7d21bcc%40thread.tacv2/Support?groupId=d4efc622-75c1-4e59-9876-4cfa6fa3d88d&tenantId=0693b5ba-4b18-4d7b-9341-f32f400a5494).
 
+## Data
+DGEC is primarily a tool for code/software development and management, so repositories SHOULD NOT be used to host data that are hosted in other systems 
+within DOI. Three exceptions to this prohibition are:
+* Sample or example data either wholly reproduced or subset from publicly available and appropriately licensed data are allowable.
+* Test data used for testing the source code in the repository either wholly reproduced or subset from publicly available and appropriately licensed data 
+are allowable.
+* Entirely synthetic or programmatically generated data, used as examples or for the purposes of software testing.
+
 ## Naming Repos 
 [From this How-To Guide on GitHub](https://github.com/bcgov/BC-Policy-Framework-For-GitHub/blob/master/BC-Gov-Org-HowTo/Naming-Repos.md)
 
