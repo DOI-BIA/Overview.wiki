@@ -30,7 +30,7 @@ BIA Source Code Policy
 
             4.  Open source licenses do not restrict who can use the software or the endeavors in which the software can be used. This allows BIA to endlessly reuse existing OSS-based products to satisfy new needs quickly and secure substantial cost savings for the Bureau.
 
-            5.  ##### Since the monetary cost of OSS typically lies in support and maintenance as opposed to licensing, OSS can provide a cost advantage in situations where many copies of the software may be required, and can mitigate risk of cost growth due to licensing in situations where the total number of users may not be known in advance.
+            5.  Since the monetary cost of OSS typically lies in support and maintenance as opposed to licensing, OSS can provide a cost advantage in situations where many copies of the software may be required, and can mitigate risk of cost growth due to licensing in situations where the total number of users may not be known in advance.
 
             6.  By sharing the responsibility for maintenance of OSS with other users, BIA can benefit by reducing the total cost of ownership for software, particularly compared with software for which BIA has sole responsibility for maintenance (e.g., GOTS).
 
