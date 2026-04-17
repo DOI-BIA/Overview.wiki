@@ -18,7 +18,7 @@ It is our hope that by releasing as much of BIA's source code as possible to Git
 
 Making the code open source helps government to implement cohesive code management and being better situated to deal with vendor turnover. If the code is public to the Department, federal project teams can see the code on a regular basis and check for pragmatic prose. As vendors transition, the code will be complete in one place and contract transition issues will be lessened.  
 
-##Getting Started**
+## Getting Started
 
 Accounts in Github are free and personal. It is recommended that your account username be your BIA username followed by a hyphen, followed by lowercase "bia". For example: "syazzie-bia".
 
