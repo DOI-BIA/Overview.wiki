@@ -6,7 +6,8 @@ Once you have an account, associate your official BIA email address with your Gi
 
 Once your account is created, users must implement both two-factor (2FA) authentication and use SSH Keys when using GitHub to enhance security. 
  
-See [here](https://help.github.com/articles/securing-your-account-with-two-factor-authentication-2fa/) for how to turn on 2FA, and [Connecting to Github with SSH](https://help.github.com/articles/connecting-to-github-with-ssh/). 
+* [Securing your account with two factor authenication](https://help.github.com/articles/securing-your-account-with-two-factor-authentication-2fa/) 
+* [Connecting to Github with SSH](https://help.github.com/articles/connecting-to-github-with-ssh/). 
 
 ## Join the BIA Organization on GitHub
 
