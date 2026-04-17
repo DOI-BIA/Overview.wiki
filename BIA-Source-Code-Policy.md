@@ -1,8 +1,8 @@
 Taken From the [Consumer Financial Protection Bureau Open Source Portal](https://cfpb.github.io/) per the [Federal Source Cody Policy M-16-21](https://obamawhitehouse.archives.gov/sites/default/files/omb/memoranda/2016/m_16_21.pdf)
 
-BIA Source Code Policy
+## BIA Source Code Policy
 
-## USE OF EXTERNAL OPEN SOURCE SOFTWARE
+### USE OF EXTERNAL OPEN SOURCE SOFTWARE
 
     1. “Open Source Software” (OSS) is software that allows its recipients to modify and redistribute the source code; as such,
         “open source” is a copyright and distribution framework and
@@ -49,7 +49,8 @@ BIA Source Code Policy
         ensure that the plan for software support (e.g., commercial or
         Government program office support) is adequate for mission need.
 
-    4.  It is important to understand both the specifics of the open source license in question and how BIA intends to use and redistribute any Bureau-modified OSS. There is a misconception that the Government is always obligated to distribute the source
+    4.  It is important to understand both the specifics of the open source 
+license in question and how BIA intends to use and redistribute any Bureau-modified OSS. There is a misconception that the Government is always obligated to distribute the source
         code of any modified OSS to the public, and therefore that OSS
         should not be integrated or modified for use in sensitive
         BIA systems. In contrast, many open source licenses permit the
@@ -67,7 +68,7 @@ BIA Source Code Policy
     6.  In order to facilitate the auditing of BIA’s software catalog, the Technology & Innovation office will use a source code analysis tool to index its open source assets and their
         respective licensing obligations.
 
-## REDISTRIBUTION OF BIA CODE
+### REDISTRIBUTION OF BIA CODE
 
     1.  Software source code written entirely by BIA staff, and by
         contractors who are developing software on behalf of BIA, is by
