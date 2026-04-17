@@ -65,7 +65,7 @@ Taken From the [Consumer Financial Protection Bureau Open Source Portal](https:/
       respective licensing obligations.
 ### REDISTRIBUTION OF BIA CODE
 
-    1. Software source code written entirely by CFPB staff, and by contractors who are developing
+   1. Software source code written entirely by CFPB staff, and by contractors who are developing
       software on behalf of CFPB, is by default a public domain work.
    2. Software source code previously released under an open source license and then modified by
       CFPB staff is considered a "joint work" (see 17 USC § 101); it is partially copyrighted,
