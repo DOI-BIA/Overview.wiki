@@ -40,11 +40,11 @@ are allowable.
 ## Visibility
 Public repositories within the DGEC are visible by anyone. Registered GitHub users can therefore use the suite of collaboration and contribution capabilities including forking projects, opening issues, engaging in discussions, and submitting pull requests. Content submitted to DGEC repositories must comply with all applicable constraints. DGEC users with write and maintain permissions must help ensure that 
 acceptable use policies are followed. Users:
-* **Must **ensure issues and pull requests do not include any prohibited data, PII, or sensitive information. If issues submitted by non-DGEC contributors do 
+* **Must** ensure issues and pull requests do not include any prohibited data, PII, or sensitive information. If issues submitted by non-DGEC contributors do 
 include prohibited such information, content must be moderated as quickly as is reasonably possible. 
-* **Must **review all pull requests to ensure compliance with data and content standards enumerated above, all DOI/Bureau/Office requirements, and all 
+* **Must** review all pull requests to ensure compliance with data and content standards enumerated above, all DOI/Bureau/Office requirements, and all 
 center level requirements.
-* **Should **[Squash and Merge](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/incorporating-changes-from-a-pull-request/about-pull-request-merges#squash-and-merge-your-pull-request-commits) pull requests to reduce the overall review burden. This ensures that every commit does not need to be reviewed, only 
+* **Should** [Squash and Merge](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/incorporating-changes-from-a-pull-request/about-pull-request-merges#squash-and-merge-your-pull-request-commits) pull requests to reduce the overall review burden. This ensures that every commit does not need to be reviewed, only 
 the head of the pull request needs to be checked.
 
 ## Naming Repos 
