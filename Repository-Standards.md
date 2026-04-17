@@ -2,6 +2,8 @@ The DGEC is a flexible, distributed version control software platform. Constrain
 
 The DGEC platform makes versioned source code and associated documentation available for review, (re-)use, and contribution. DOI Office/Bureau staff recognize use of the DGEC to meet these goals takes many forms – ranging from simply viewing source code, to submitting issues, to code development.
 
+[DOI Github Enterprise Cloud - Development Guidance](https://doimspp.sharepoint.com/sites/ocio-DOI-GitHub-Enterprise/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2Focio%2DDOI%2DGitHub%2DEnterprise%2FShared%20Documents%2FGeneral%2FRules%20of%20Behavior%2FDGEC%20Development%20Guidance%2Epdf&parent=%2Fsites%2Focio%2DDOI%2DGitHub%2DEnterprise%2FShared%20Documents%2FGeneral%2FRules%20of%20Behavior&p=true&ga=1)
+
 ## Repository Classification
 Repositories within the DGEC may be classified as having one of three visibility types – private, internal, or public. Code intended for public release must be first created within a private or internal repository pending approval for release following the Office/Bureau-specific policy. Repository characteristics are:
 * Repository Type: The classification of the repository.
