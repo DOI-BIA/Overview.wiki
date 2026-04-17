@@ -1,4 +1,4 @@
-Welcome to the GitHub guidance wiki for Indian Affairs! This is the jump-off point for all guidance related to software development in the Bureau of Indian Affairs (BIA) where GitHub will be used as the version control system and/or for developers to collaborate.  
+Welcome to the GitHub guidance wiki for Indian Affairs! This is the jump-off point for all guidance related to software development in the Bureau of Indian Affairs (BIA) where GitHub will be used as the version control system for developers to collaborate.  
 
 * The main organization page is at [https://github.com/DOI-BIA](https://github.com/DOI-BIA).
 * The BIA Github Admin is Christopher (Chris) J Allen (christopherj.allen@bia.gov) with the Office of Information Technology - [chrisallen-bia](https://github.com/chrisallen-bia)
