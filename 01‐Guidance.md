@@ -48,20 +48,14 @@ It should also be noted that any and all code that is part of a system(s) that a
 
 ### Other Guidance
 
-[Privacy Impact Assessment](https://www.doi.gov/sites/doi.gov/files/uploads/GitHub-Adapted-PIA.pdf) - Department of Interior Adapted Privacy Impact Assessment for GitHub  
-  
-[Terms Of Service](https://help.github.com/articles/amendment-to-github-terms-of-service-applicable-to-u-s-federal-government-users/) - Agreement between GitHub, Inc. and U.S. federal government users 
+* [Privacy Impact Assessment](https://www.doi.gov/sites/doi.gov/files/uploads/GitHub-Adapted-PIA.pdf) - Department of Interior Adapted Privacy Impact Assessment for GitHub  
+* [Terms Of Service](https://help.github.com/articles/amendment-to-github-terms-of-service-applicable-to-u-s-federal-government-users/) - Agreement between GitHub, Inc. and U.S. federal government users 
 
-[BIA Source Code Policy](https://www.github.com/DOI-BIA) - Based on Consumer Financial Protection Bureau (CFPB) Source Code Policy
-  
-[BIA GitHub Code of Conduct](https://github.com/DOI-BIA/01-guidance/blob/master/CODE_OF_CONDUCT.md) - This Code of Conduct is distributed under a Creative Commons Attribution-ShareAlike license
+* [BIA Source Code Policy](https://www.github.com/DOI-BIA) - Based on Consumer Financial Protection Bureau (CFPB) Source Code Policy
+* [BIA GitHub Code of Conduct](https://github.com/DOI-BIA/01-guidance/blob/master/CODE_OF_CONDUCT.md) - This Code of Conduct is distributed under a Creative Commons Attribution-ShareAlike license
 
-[Code Review Guidelines](https://github.com/DOI-BIA/01-guidance/wiki/BLM-Code-Review-Guidelines) - Based on Consumer Financial Protection Bureau (CFPB) Code Review Guidelines  
-
-[Government Best Practices for open source using GitHub from 18f](https://www.digitalgov.gov/2013/11/06/github-for-government/)  
-
-[Government best practices](http://government.github.io/best-practices/) - Note this is for Governmental entities of any size (national/federal, state, local, and municipal) and for any country
-
-[Repository Naming Standards](https://github.com/DOI-BLM/01-guidance/wiki/Repository-Naming-Standards)
-
-[Notes on GitHub and FedRamp](https://github.com/government/best-practices/issues/35) - Government account required for access
+* [Code Review Guidelines](https://github.com/DOI-BIA/01-guidance/wiki/BLM-Code-Review-Guidelines) - Based on Consumer Financial Protection Bureau (CFPB) Code Review Guidelines  
+* [Government Best Practices for open source using GitHub from 18f](https://www.digitalgov.gov/2013/11/06/github-for-government/)  
+* [Government best practices](http://government.github.io/best-practices/) - Note this is for Governmental entities of any size (national/federal, state, local, and municipal) and for any country
+* [Repository Naming Standards](https://github.com/DOI-BLM/01-guidance/wiki/Repository-Naming-Standards)
+* [Notes on GitHub and FedRamp](https://github.com/government/best-practices/issues/35) - Government account required for access
