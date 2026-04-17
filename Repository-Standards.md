@@ -21,6 +21,14 @@ Therefore, DOI Office/Bureau staff may transfer repositories into the DGEC as pa
 
 DGEC provides an approved system for code versioning and development of custom code for DOI Office/Bureau projects while also providing an avenue for publishing this code to code.gov and facilitating DOI’s code inventory
 
+## Users
+DGEC users are the DOI Office/Bureau staff and sponsored collaborators with write, maintain, and administrative privileges providing access to some or all repositories within the DGEC. Sponsored collaborators are external, non-DOI staff who have write or maintain privileges for repositories within the DGEC (see workflows in Sponsored collaborator documentation). 
+
+The specific privileges available to DGEC users are available within the [Repository Roles for an Organization](https://docs.github.com/en/organizations/managing-user-access-to-your-organizations-repositories/managing-repository-roles/repository-roles-for-an-organization) documentation. Please note 
+that all DGEC users, including sponsored collaborators, require a licensed seat from their DOI/Bureau/Office. To obtain a licensed seat, please contact your DGEC license manager.
+
+Training resources for all DGEC users are available in DOI Talent and for questions related to GitHub see the GitHub.com documentation. For questions or assistance, please use the [DGEC Support channel in Microsoft Teams](https://teams.microsoft.com/l/channel/19%3Af0a88d8b77184bb383fca36ba7d21bcc%40thread.tacv2/Support?groupId=d4efc622-75c1-4e59-9876-4cfa6fa3d88d&tenantId=0693b5ba-4b18-4d7b-9341-f32f400a5494).
+
 ## Naming Repos 
 [From this How-To Guide on GitHub](https://github.com/bcgov/BC-Policy-Framework-For-GitHub/blob/master/BC-Gov-Org-HowTo/Naming-Repos.md)
 
