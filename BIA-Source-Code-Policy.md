@@ -4,8 +4,7 @@ BIA Source Code Policy
 
 ## USE OF EXTERNAL OPEN SOURCE SOFTWARE
 
-    1.  “Open Source Software” (OSS) is software that allows its recipients to modify 
-and redistribute the source code; as such,
+    1. “Open Source Software” (OSS) is software that allows its recipients to modify and redistribute the source code; as such,
         “open source” is a copyright and distribution framework and
         makes no implications regarding technical support
         or indemnification. In almost all cases, OSS meets the
