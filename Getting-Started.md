@@ -33,7 +33,7 @@ It should also be noted that any and all code that is part of a system(s) that a
 
 * [BIA Source Code Policy](https://github.com/DOI-BIA/Overview/wiki/BIA-Source-Code-Policy) - Based on Consumer Financial Protection Bureau (CFPB) Source Code Policy
 * [BIA GitHub Code of Conduct](https://github.com/DOI-BIA/Overview/wiki/BIA-Code-of-Conduct) - This Code of Conduct is distributed under a Creative Commons Attribution-ShareAlike license
-* [Code Review Guidelines](https://github.com/DOI-BIA/01-guidance/wiki/BIA-Code-Review-Guidelines) - Based on Consumer Financial Protection Bureau (CFPB) Code Review Guidelines  
+* [Code Review Guidelines](https://github.com/DOI-BIA/Overview/wiki/BIA-Code-Review-Guidelines) - Based on Consumer Financial Protection Bureau (CFPB) Code Review Guidelines  
 * [Government best practices](http://government.github.io/best-practices/) - Note this is for Governmental entities of any size (national/federal, state, local, and municipal) and for any country
 * [Repository Naming Standards](https://github.com/DOI-BIA/01-guidance/wiki/Repository-Naming-Standards)
 * [FedRAMP and GitHub](https://government.github.com/fedramp-faq) - GitHub’s FedRAMP Tailored authorization confirms GitHub's commitment to Government information security.
