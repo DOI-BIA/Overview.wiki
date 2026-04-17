@@ -1,6 +1,6 @@
 Taken From the [Consumer Financial Protection Bureau Open Source Portal](https://cfpb.github.io/) per the [Federal Source Cody Policy M-16-21](https://obamawhitehouse.archives.gov/sites/default/files/omb/memoranda/2016/m_16_21.pdf)
 
-## BIA Source Code Policy
+***
 
 ### USE OF EXTERNAL OPEN SOURCE SOFTWARE
 
