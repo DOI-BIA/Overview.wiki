@@ -1,6 +1,6 @@
 ## Getting Started
 
-Accounts in Github are free and personal. It is recommended that your account username be your BIA username followed by a hyphen, followed by lowercase "bia". For example: "syazzie-bia".
+Accounts in Github are free and personal. It is recommended that your account username be your BIA username followed by a hyphen, followed by lowercase "bia". For example: "****syazzie-bia****".
 
 Once you have an account, associate your official BIA email address with your GitHub account. Ensure your official email address is public. Also, when taking any web-based actions on GitHub, make sure your primary email address is set to your official BIA email address (username@bia.gov or username@indianaffairs.gov).  
 
