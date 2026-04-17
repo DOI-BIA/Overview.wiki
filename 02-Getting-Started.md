@@ -17,7 +17,7 @@ After you have created your GitHub account, send an email to christopherj.allen@
 * After you accept the invitation, by default your account will be listed as 'Private'. 
 ![Screenshot of an entry in the list of organization members. Next to the username, a dropdown menu, labeled &quot;Private&quot;, is outlined in dark orange.](https://docs.github.com/assets/cb-24928/mw-1440/images/help/organizations/member-visibility-link.webp)
 
-Realize that all usage of the DOI-BIA organization is subject to the [BIA Code of Conduct](https://github.com/DOI-BIA/Overview/wiki/BIA-Code-of-Conduct).
+_All usage of the DOI-BIA organization is subject to the [BIA Code of Conduct](https://github.com/DOI-BIA/Overview/wiki/BIA-Code-of-Conduct)._
   
 ### How does GitHub work?
 
