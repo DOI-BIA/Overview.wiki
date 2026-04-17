@@ -40,6 +40,7 @@ The following behaviors are considered harassment and are unacceptable within ou
 
 ## Prohibited Content
 Content prohibitions are based on the visibility level of a code repository.
+
 Public repositories within DGEC MUST NOT:
 * Contain PII
 * Contain or reference sensitive, protected or restricted data
