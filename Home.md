@@ -10,11 +10,7 @@ DOI Enterprise Cloud-based GitHub environment provides an approved DOI-wide coll
 
 Additional Guidance for the Department of Interior Github Enterprise Cloud can be at the [DGEC Sharepoint Site](https://doimspp.sharepoint.com/sites/ocio-DOI-GitHub-Enterprise/SitePages/Home.aspx).
 
-***
-
-
-
-## Background: Why is Github needed within BIA?
+## Why is Github needed within BIA?
 
 In addition to previous policies on [Paperwork Elimination](https://www.whitehouse.gov/omb/fedreg_gpea2), Transparency and Open Government [M-09-12](https://www.whitehouse.gov/sites/whitehouse.gov/files/omb/memoranda/2009/m09-12.pdf) and [M-10-06](https://www.treasury.gov/open/Documents/m10-06.pdf), and [Guidance for Third Party Application Use](https://obamawhitehouse.archives.gov/sites/default/files/omb/assets/memoranda_2010/m10-23.pdf), the following more recent policies prescribe direction to be followed with regard to websites, digital services and application code:  [Policies for Federal Agency Public Websites and Digital Services M-17-06](https://www.whitehouse.gov/sites/whitehouse.gov/files/omb/memoranda/2017/m-17-06.pdf) and [Federal Source Code policy M-16-21](https://code.gov/#/policy-guide/policy/introduction).  
 
