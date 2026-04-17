@@ -2,7 +2,7 @@ Taken From the [Consumer Financial Protection Bureau Open Source Portal](https:/
 
 BIA Source Code Policy
 
-1.  USE OF EXTERNAL OPEN SOURCE SOFTWARE
+## 1. USE OF EXTERNAL OPEN SOURCE SOFTWARE
 
     1.  “Open Source Software” (OSS) is software that allows its recipients to modify and redistribute the source code; as such,
         “open source” is a copyright and distribution framework and
@@ -67,7 +67,7 @@ BIA Source Code Policy
     6.  In order to facilitate the auditing of BIA’s software catalog, the Technology & Innovation office will use a source code analysis tool to index its open source assets and their
         respective licensing obligations.
 
-2.  REDISTRIBUTION OF BIA CODE
+## 2.  REDISTRIBUTION OF BIA CODE
 
     1.  Software source code written entirely by BIA staff, and by
         contractors who are developing software on behalf of BIA, is by
