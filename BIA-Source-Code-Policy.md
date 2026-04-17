@@ -65,38 +65,24 @@ Taken From the [Consumer Financial Protection Bureau Open Source Portal](https:/
       respective licensing obligations.
 ### REDISTRIBUTION OF BIA CODE
 
-    1.  Software source code written entirely by BIA staff, and by
-        contractors who are developing software on behalf of BIA, is by
-        default a public domain work.
-
-    2.  Software source code previously released under an open source
-        license and then modified by BIA staff is considered a “joint
-        work” (see 17 USC § 101); it is partially copyrighted, partially
-        public domain, and as a whole is protected by the copyrights of
-        the non-government authors and must be released according to the
-        terms of the original open-source license.
-
-    3.  All source code as defined in 2)a and 2)b above must be
-        catalogued and shared with the general public via a highly
-        visible, easily accessible online source code community that
-        facilitates the code’s reuse. Source code shall not be released
-        if any of the following conditions are met:
-
-        1.  The author of the code in question determines that the code
-            is too crude to merit distribution or provide value to the
-            broader community.
-
-        2.  The Government does not have the rights to reproduce and
-            release the item. The Government has public release rights
-            when the software is developed by Government personnel, when
-            the Government receives “unlimited rights” in software
-            developed by a contractor at Government expense, or when
-            pre-existing OSS is modified by or for the Government.
-
-        3.  The public release of the item is restricted by other law or
-            regulation, such as the Export Administration Regulations or
-            the International Traffic in Arms Regulation.
-
-        4.  BIA cybersecurity staff determine that the public release of
-            such code would pose an unacceptable risk to BIA’s
-            operational security.
+    1. Software source code written entirely by CFPB staff, and by contractors who are developing
+      software on behalf of CFPB, is by default a public domain work.
+   2. Software source code previously released under an open source license and then modified by
+      CFPB staff is considered a "joint work" (see 17 USC § 101); it is partially copyrighted,
+      partially public domain, and as a whole is protected by the copyrights of the non-government
+      authors and must be released according to the terms of the original open-source license.
+   3. All source code as defined in 2)a and 2)b above must be catalogued and shared with the general
+      public via a highly visible, easily accessible online source code community that facilitates
+      the code’s reuse. Source code shall not be released if any of the following conditions are
+      met:
+      1. The author of the code in question determines that the code is too crude to merit
+         distribution or provide value to the broader community.
+      2. The Government does not have the rights to reproduce and release the item. The
+         Government has public release rights when the software is developed by Government
+         personnel, when the Government receives "unlimited rights" in software developed by a
+         contractor at Government expense, or when pre-existing OSS is modified by or for the
+         Government.
+      3. The public release of the item is restricted by other law or regulation, such as the
+         Export Administration Regulations or the International Traffic in Arms Regulation.
+      4. CFPB cybersecurity staff determine that the public release of such code would pose an
+         unacceptable risk to CFPB's operational security.
