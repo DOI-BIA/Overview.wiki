@@ -2,7 +2,7 @@
 
 Accounts in Github are free and personal. It is recommended that your account username be your BIA username followed by a hyphen, followed by lowercase "bia". For example: "****syazzie-bia****".
 
-Once you have an account, associate your official BIA email address with your GitHub account. Ensure your official email address is public. Also, when taking any web-based actions on GitHub, make sure your primary email address is set to your official BIA email address (username@bia.gov or username@indianaffairs.gov).  
+Once you have an account, associate your official BIA email address with your GitHub account. Also, when taking any web-based actions on GitHub, make sure your primary email address is set to your official BIA email address (username@bia.gov or username@indianaffairs.gov).  
 
 Once your account is created, users must implement both two-factor (2FA) authentication and use SSH Keys when using GitHub to enhance security. 
  
