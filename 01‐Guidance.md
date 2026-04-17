@@ -27,7 +27,7 @@ Once you have an account, associate your official BIA email address with your Gi
 Once your account is created, users must implement both two-factor (2FA) authentication and use SSH Keys when using GitHub to enhance security.  
 See [here](https://help.github.com/articles/securing-your-account-with-two-factor-authentication-2fa/) for how to turn on 2FA, and [Connecting to Github with SSH](https://help.github.com/articles/connecting-to-github-with-ssh/). 
 
-**Join the BIA Organization on GitHub**  
+## Join the BIA Organization on GitHub
 
 Once you have a GitHub account, send an email to christopherj.allen@bia.gov and request to join the BIA organization - [https://github.com/DOI-BIA}(https://github.com/DOI-BIA).
 * Include your GitHub account name
@@ -36,17 +36,17 @@ Once your organization administrator approves your membership, they will invite 
 
 Realize that all usage of the DOI-BIA organization is subject to the [BIA Code of Conduct](https://github.com/DOI-BIA/01-guidance/blob/master/CODE_OF_CONDUCT.md).
   
-##How does GitHub work?
+### How does GitHub work?
 
 Training on the use of Github is beyond the scope of this set of guidance, however, more info can be found on the [official GitHub Youtube channel -GitHub for Beginners Playlist ](https://youtube.com/playlist?list=PL0lo9MOBetEFcp4SCWinBdpml9B2U25-f&si=aaITNOk0W0Rys_en).
 
-##Code Repository Management
+### Code Repository Management
 
 It is crucial that BIA keeps their home repository/organization clean and maintained, whereby old code that is end-of-life and/or no longer used will be taken down. In these cases, the BIA Github administration team will work with the code sponsors/owners to decide whether or not code should continue to be hosted. In those cases where the code is to be removed, it shall be archived pursuant to the [official GitHub instructions to archive repositories](https://help.github.com/en/articles/archiving-repositories).  A descriptive note shall be added in the project description field at the top of the page before/while doing the archiving. 
 
 It should also be noted that any and all code that is part of a system(s) that are considered "investments" (see Capitol Planning and Investment Control - CPIC for definitions of what constitutes an investment) shall be properly decommissioned according to those policies [Click here for BLM CPIC policies](https://sites.google.com/a/blm.gov/wo800im/policies) and [here for DOI CPIC policies] (https://www.doi.gov/ocio/policy-mgmt-support/capital-planning-and-investment-control).  All [DOI](hhttps://www.doi.gov/ocio/policy-mgmt-support/information-and-records-management/records-management-policies-guidance) and [BIA](https://doimspp.sharepoint.com/sites/ocio-eerdms/SitePages/Records%20Management%20Guidebook.aspx?ga=1&isSPOFile=1&xsdata=MDV8MDJ8fGIzODg5ZWZjM2Y4ZDRjNjU0MTQwMDhkZTZhNjhmMzMyfDA2OTNiNWJhNGIxODRkN2I5MzQxZjMyZjQwMGE1NDk0fDB8MHw2MzkwNjUxOTYxMjI0ODkxNTJ8VW5rbm93bnxWR1ZoYlhOVFpXTjFjbWwwZVZObGNuWnBZMlY4ZXlKRFFTSTZJbFJsWVcxelgwRlVVRk5sY25acFkyVmZVMUJQVEU5R0lpd2lWaUk2SWpBdU1DNHdNREF3SWl3aVVDSTZJbGRwYmpNeUlpd2lRVTRpT2lKUGRHaGxjaUlzSWxkVUlqb3hNWDA9fDF8TDJOb1lYUnpMekU1T2pBeU9UZzBNRFU1TFRCaE5tUXROREpqTnkwNU5Ua3dMVEppT1RBNE5UTmxOemM0TlY4Mk5XSmlZVGM1TXkxa1ptRTRMVFJsT1dJdFlUWmlPQzB3WldKaE5tRTNZek0wWmpWQWRXNXhMbWRpYkM1emNHRmpaWE12YldWemMyRm5aWE12TVRjM01Ea3lNamd4TURVd01nPT18MGQyZDRkZmFiMmFkNGEzMjQxNDAwOGRlNmE2OGYzMzJ8MTk3YTliNjAxYTY3NDlmNWE1MzMxMzkzMjdmNmRmMDc%3D&sdata=SERDck83VzhDOVp5TWhDR2QxdStVakMydTlZSnhtN1ZEL3kwbHA3R0ZWTT0%3D&ovuser=0693b5ba-4b18-4d7b-9341-f32f400a5494%2CChristopherJ.Allen%40indianaffairs.gov&OR=Teams-HL&CT=1776444571132&clickparams=eyJBcHBOYW1lIjoiVGVhbXMtRGVza3RvcCIsIkFwcFZlcnNpb24iOiI0OS8yNjAyMjcwNDIxNSJ9) records management policies and procedures shall also be taken into consideration. 
 
-## Other Guidance
+### Other Guidance
 
 [Privacy Impact Assessment](https://www.doi.gov/sites/doi.gov/files/uploads/GitHub-Adapted-PIA.pdf) - Department of Interior Adapted Privacy Impact Assessment for GitHub  
   
