@@ -1,3 +1,26 @@
+The DGEC is a flexible, distributed version control software platform. Constraints exist to ensure conformance with applicable federal laws and policies. These constraints ensure the continued authorization to operate within the broader GitHub community for all DGEC users, while protecting DOI Office/Bureau information assets.
+
+The DGEC platform makes versioned source code and associated documentation available for review, (re-)use, and contribution. DOI Office/Bureau staff recognize use of the DGEC to meet these goals takes many forms – ranging from simply viewing source code, to submitting issues, to code development.
+
+## Repository Classification
+Repositories within the DGEC may be classified as having one of three visibility types – private, internal, or public. Code intended for public release must be first created within a private or internal repository pending approval for release following the Office/Bureau-specific policy. Repository characteristics are:
+* Repository Type: The classification of the repository.
+* Visibility: The scope of access for DGEC and non-DGEC users.
+* Information Type: The classifications of information that are allowable within the repository.
+* Use Context: The intended use of the repository type within the DGEC.
+
+Repository visibility may be set at one of three levels noted above depending on the information type contained within the repository. Repository maintainers are responsible for identifying and maintaining the appropriate classification for their repositories.
+
+## Repository Ownership
+Repositories within DGEC MUST be maintained by DOI Office/Bureau staff. Therefore, it is prohibited to transfer repository ownership to a non-DGEC 
+organization or to create repositories solely for sponsored collaborators.
+
+It is recognized that in some instances development efforts occur through external contracts. Source code repositories delivered through external contracts should be transferred to an appropriate DGEC organization repository upon completion of the contracted work.
+
+Therefore, DOI Office/Bureau staff may transfer repositories into the DGEC as part of a completed contract or collaboration. The repository must be maintained by these staff within the DGEC upon taking ownership.
+
+DGEC provides an approved system for code versioning and development of custom code for DOI Office/Bureau projects while also providing an avenue for publishing this code to code.gov and facilitating DOI’s code inventory
+
 ## Naming Repos 
 [From this How-To Guide on GitHub](https://github.com/bcgov/BC-Policy-Framework-For-GitHub/blob/master/BC-Gov-Org-HowTo/Naming-Repos.md)
 
