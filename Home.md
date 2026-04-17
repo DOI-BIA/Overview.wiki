@@ -1,4 +1,3 @@
-![BIA LOGO](https://www.bia.gov/sites/default/files/default_images/bia_logo.png)
 Welcome to the GitHub guidance wiki for Indian Affairs! This is the jump-off point for all guidance related to software development in the Bureau of Indian Affairs (BIA) where GitHub will be used as the version control system for developers to collaborate.  
 
 * The main organization page is at [https://github.com/DOI-BIA](https://github.com/DOI-BIA).
