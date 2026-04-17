@@ -14,7 +14,7 @@ Once you have a GitHub account, send an email to christopherj.allen@bia.gov and 
 Once your organization administrator approves your membership, they will invite you to join the BIA organization. Once you have accepted the invitation, by default your account will be listed as 'Private'. 
 ![Screenshot of an entry in the list of organization members. Next to the username, a dropdown menu, labeled &quot;Private&quot;, is outlined in dark orange.](https://docs.github.com/assets/cb-24928/mw-1440/images/help/organizations/member-visibility-link.webp)
 
-Realize that all usage of the DOI-BIA organization is subject to the [BIA Code of Conduct](https://github.com/DOI-BIA/01-guidance/blob/master/CODE_OF_CONDUCT.md).
+Realize that all usage of the DOI-BIA organization is subject to the [BIA Code of Conduct](https://github.com/DOI-BIA/Overview/wiki/BIA-Code-of-Conduct).
   
 ### How does GitHub work?
 
@@ -31,8 +31,8 @@ It should also be noted that any and all code that is part of a system(s) that a
 * [Privacy Impact Assessment](https://www.doi.gov/sites/doi.gov/files/uploads/GitHub-Adapted-PIA.pdf) - Department of Interior Adapted Privacy Impact Assessment for GitHub  
 * [Terms Of Service](https://help.github.com/articles/amendment-to-github-terms-of-service-applicable-to-u-s-federal-government-users/) - Agreement between GitHub, Inc. and U.S. federal government users 
 
-* [BIA Source Code Policy](https://www.github.com/DOI-BIA) - Based on Consumer Financial Protection Bureau (CFPB) Source Code Policy
-* [BIA GitHub Code of Conduct](https://github.com/DOI-BIA/01-guidance/blob/master/CODE_OF_CONDUCT.md) - This Code of Conduct is distributed under a Creative Commons Attribution-ShareAlike license
+* [BIA Source Code Policy](https://github.com/DOI-BIA/Overview/wiki/BIA-Source-Code-Policy) - Based on Consumer Financial Protection Bureau (CFPB) Source Code Policy
+* [BIA GitHub Code of Conduct](https://github.com/DOI-BIA/Overview/wiki/BIA-Code-of-Conduct) - This Code of Conduct is distributed under a Creative Commons Attribution-ShareAlike license
 * [Code Review Guidelines](https://github.com/DOI-BIA/01-guidance/wiki/BIA-Code-Review-Guidelines) - Based on Consumer Financial Protection Bureau (CFPB) Code Review Guidelines  
 * [Government best practices](http://government.github.io/best-practices/) - Note this is for Governmental entities of any size (national/federal, state, local, and municipal) and for any country
 * [Repository Naming Standards](https://github.com/DOI-BIA/01-guidance/wiki/Repository-Naming-Standards)
