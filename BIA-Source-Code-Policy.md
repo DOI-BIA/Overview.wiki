@@ -22,19 +22,19 @@ BIA Source Code Policy
             BIA to seek out OSS when conducting market research on
             software for Bureau-wide use:
 
-            1.  ##### Publicly available source code enables continuous and broad peer review that ensures rigorous security and reliability. Specifically, this process encourages the identification and elimination of defects that might otherwise go unrecognized by a more limited core development team.
+            1.  Publicly available source code enables continuous and broad peer review that ensures rigorous security and reliability. Specifically, this process encourages the identification and elimination of defects that might otherwise go unrecognized by a more limited core development team.
 
-            2.  ##### The unrestricted ability to modify software source code enables BIA to respond more rapidly to constantly changing missions and markets, and is critical to BIA's ability to create new tools and keep pace with industry.
+            2.  The unrestricted ability to modify software source code enables BIA to respond more rapidly to constantly changing missions and markets, and is critical to BIA's ability to create new tools and keep pace with industry.
 
-            3.  ##### Using OSS instead of proprietary software may reduce reliance on a particular software developer or vendor. OSS can be operated and maintained by multiple vendors, thus reducing barriers to entry and exit.
+            3.  Using OSS instead of proprietary software may reduce reliance on a particular software developer or vendor. OSS can be operated and maintained by multiple vendors, thus reducing barriers to entry and exit.
 
-            4.  ##### Open source licenses do not restrict who can use the software or the endeavors in which the software can be used. This allows BIA to endlessly reuse existing OSS-based products to satisfy new needs quickly and secure substantial cost savings for the Bureau.
+            4.  Open source licenses do not restrict who can use the software or the endeavors in which the software can be used. This allows BIA to endlessly reuse existing OSS-based products to satisfy new needs quickly and secure substantial cost savings for the Bureau.
 
             5.  ##### Since the monetary cost of OSS typically lies in support and maintenance as opposed to licensing, OSS can provide a cost advantage in situations where many copies of the software may be required, and can mitigate risk of cost growth due to licensing in situations where the total number of users may not be known in advance.
 
-            6.  ##### By sharing the responsibility for maintenance of OSS with other users, BIA can benefit by reducing the total cost of ownership for software, particularly compared with software for which BIA has sole responsibility for maintenance (e.g., GOTS).
+            6.  By sharing the responsibility for maintenance of OSS with other users, BIA can benefit by reducing the total cost of ownership for software, particularly compared with software for which BIA has sole responsibility for maintenance (e.g., GOTS).
 
-            7.  ##### OSS is particularly suitable for rapid prototyping and experimentation, where the ability to “test drive” the software with minimal costs and administrative delays can be important.
+            7.  OSS is particularly suitable for rapid prototyping and experimentation, where the ability to “test drive” the software with minimal costs and administrative delays can be important.
 
         2.  While these considerations may be relevant, they may not be
             the overriding drivers to any decision about software.
@@ -49,10 +49,7 @@ BIA Source Code Policy
         ensure that the plan for software support (e.g., commercial or
         Government program office support) is adequate for mission need.
 
-    4.  It is important to understand both the specifics of the open
-        source license in question and how BIA intends to use and
-        redistribute any Bureau-modified OSS. There is a misconception
-        that the Government is always obligated to distribute the source
+    4.  It is important to understand both the specifics of the open source license in question and how BIA intends to use and redistribute any Bureau-modified OSS. There is a misconception that the Government is always obligated to distribute the source
         code of any modified OSS to the public, and therefore that OSS
         should not be integrated or modified for use in sensitive
         BIA systems. In contrast, many open source licenses permit the
@@ -64,13 +61,10 @@ BIA Source Code Policy
         General Public License) do require distribution of the
         corresponding source code to the recipient of the software.
 
-    5.  When contracting developer services, BIA will encourage vendors
-        to use open source technology wherever possible, for the reasons
+    5.  When contracting developer services, BIA will encourage vendors to use open source technology wherever possible, for the reasons
         cited in a)i-vii above.
 
-    6.  In order to facilitate the auditing of BIA’s software catalog,
-        the Technology & Innovation office will use a source code
-        analysis tool to index its open source assets and their
+    6.  In order to facilitate the auditing of BIA’s software catalog, the Technology & Innovation office will use a source code analysis tool to index its open source assets and their
         respective licensing obligations.
 
 2.  REDISTRIBUTION OF BIA CODE
