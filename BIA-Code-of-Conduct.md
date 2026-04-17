@@ -50,7 +50,7 @@ Public repositories within DGEC MUST NOT:
 Note that Git Repos contain histories of all files and simply removing PII or other controlled data from the current version of files will always leave this information in the history unless carefully removed. See [Git Tools - Rewriting History](https://git-scm.com/book/en/v2/Git-Tools-Rewriting-History) for one potential remediation strategy to remove prohibited information from Git histories.
 
 Internal and private repositories within DGEC MAY:
-• Contain PII appropriate to its visibility, reference or include sensitive information with appropriate metadata labelling such information.
+* Contain PII appropriate to its visibility, reference or include sensitive information with appropriate metadata labelling such information.
 
 ## Consequences of Unacceptable Behavior
 Unacceptable behavior from any community member, including sponsors and those with decision-making authority, will not be tolerated.
