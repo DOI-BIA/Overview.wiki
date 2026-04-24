@@ -1,8 +1,6 @@
 ## Getting Started
 
-Accounts in Github are free and personal. It is recommended that your account username be your BIA username followed by a hyphen, followed by lowercase "bia". For example: "****syazzie-bia****".
-
-The next step requires that you associate your official BIA email address with your GitHub account. Also, when taking any web-based actions on GitHub, make sure your primary email address is set to your official BIA email address (username@bia.gov or username@indianaffairs.gov).  
+Once licenses have been approved and distributed to the user, DGEC Administrators will add via Entra.
 
 Users must implement both two-factor (2FA) authentication and use SSH Keys when using GitHub to enhance security. 
  
@@ -11,11 +9,7 @@ Users must implement both two-factor (2FA) authentication and use SSH Keys when 
 
 ## Join the BIA Organization on GitHub
 
-After you have created your GitHub account, send an email to christopherj.allen@bia.gov and request to join the BIA organization - [https://github.com/DOI-BIA](https://github.com/DOI-BIA).
-* Include your GitHub account name
-* After the organization administrator approves your membership you will be invited to join the BIA organization. 
-* After you accept the invitation, by default your account will be listed as 'Private'. 
-![Screenshot of an entry in the list of organization members. Next to the username, a dropdown menu, labeled &quot;Private&quot;, is outlined in dark orange.](https://docs.github.com/assets/cb-24928/mw-1440/images/help/organizations/member-visibility-link.webp)
+
 
 _All usage of the DOI-BIA organization is subject to the [BIA Code of Conduct](https://github.com/DOI-BIA/Overview/wiki/BIA-Code-of-Conduct)._
   
